@@ -1,7 +1,9 @@
 [Game Design Concept](https://github.com/diogoeiras/sevensisters/wiki/Game-Design-Concept)
 
 [Story] (https://github.com/diogoeiras/sevensisters/wiki/Story)
-# Characters
+
+[Characters] (https://github.com/diogoeiras/sevensisters/wiki/Personagens)
+
 # Art
 # Sound
 # Programming
