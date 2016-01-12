@@ -1,4 +1,4 @@
-# Game Design Concept
+<# Game Design Concept>
 # Story
 # Characters
 # Art
