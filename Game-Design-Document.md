@@ -1,4 +1,4 @@
-<# Game Design Concept>
+[Game Design Concept](https://github.com/diogoeiras/sevensisters/wiki/Game-Design-Concept)
 # Story
 # Characters
 # Art
