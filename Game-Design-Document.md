@@ -2,7 +2,7 @@
 
 [Story] (https://github.com/diogoeiras/sevensisters/wiki/Story)
 
-[Characters] (https://github.com/diogoeiras/sevensisters/wiki/Personagens)
+[Characters] (https://github.com/diogoeiras/sevensisters/wiki/Characters)
 
 # Art
 # Sound
