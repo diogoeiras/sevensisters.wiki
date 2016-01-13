@@ -7,7 +7,9 @@
 # Art
 # Sound
 # Programming
-# Level design
+
+[Level design] (https://github.com/diogoeiras/sevensisters/wiki/Level-Design)
+
 # User Interface
 # Gameplay
 # Prototype
