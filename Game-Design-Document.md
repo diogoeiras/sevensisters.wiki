@@ -4,7 +4,8 @@
 
 [Characters] (https://github.com/diogoeiras/sevensisters/wiki/Characters)
 
-# Art
+[Art] (https://github.com/diogoeiras/sevensisters/wiki/Art)
+
 # Sound
 # Programming
 
