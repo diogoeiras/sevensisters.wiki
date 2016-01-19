@@ -21,7 +21,7 @@ Juntamente com Zeus, originou Lacedaemon e Eurotas. O Monte Taygetus surge como 
 
 ##Celeno
 Celeno também foi amada pelo Deus Poseidon, e o seu nome significa escuro ou negro.
-
+***
 #Orion
 Orion era um elegante gigante agraciado com a capacidade de andar sobre a água por seu pai Poseidon. Companheiro de caça da Deusa Artemis, era um caçador exímio, com grande talento no uso do arco e flechas.
 
@@ -34,5 +34,7 @@ Zeus era o Rei dos Deuses, e simultaneamente o Deus do céu, do tempo, da lei, o
 #Poseidon
 Deus grego do Mar, rios, cheias e também secas. Tal como Zeus surge como um homem maduro de barba negra mas associado a um tridente.
 
+TIRAR POSEIDON E COLOCAR ARTÉMIS
+***
 #Antreas e Deion
 Antreas significa guerreiro ou simplesmente homem, e Deion significa seguidor de Zeus, e no nosso jogo representam soldados humanos que protegem a porta do templo de Apollo (a Portara) na ilha de Naxos. Estes soldados apoiam e protegem as ninfas, pois Deion encontra-se enamorado por Merope, e Antreas, enternecido pela tristeza das ninfas, promete ajudá-las na sua fuga de Orion.
