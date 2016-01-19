@@ -12,6 +12,5 @@ A medida que o projeto evoluía, foram efetuados algumas abordagens diversificad
 
 Toda a arte do jogo remete também para desenhos a lápis em papel, lembrando livros e civilizações antigas, o que permite também uma maior imersão do jogador na história e no ambiente mitológico.
 
- ![alt tag](https://github.com/diogoeiras/sevensisters/blob/master/caminho.png)
  ![alt tag](https://github.com/diogoeiras/sevensisters/blob/master/mapa.png)
  
