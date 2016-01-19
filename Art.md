@@ -2,10 +2,10 @@ Inicialmente abordou-se um conceito pixelizado, comum a alguns dos jogos deste g
  ![alt tag](https://github.com/diogoeiras/sevensisters/blob/master/respirar-man1.png)
  ![alt tag](https://github.com/diogoeiras/sevensisters/blob/master/respirar-man2.png)
  ![alt tag](https://github.com/diogoeiras/sevensisters/blob/master/viraracabeça-man1.png)
- ![alt tag](https://github.com/diogoeiras/sevensisters/blob/master/Warrior.png)
 
 A medida que o projeto evoluía, foram efetuados algumas abordagens diversificadas e optou-se por um estilo que lembra as marionetas de sombra.Aqui a estrutura base das personagens e dos elementos de jogo é fixa, sendo alterados alguns elementos modulares que conferem especificidade. 
 
+ ![alt tag](https://github.com/diogoeiras/sevensisters/blob/master/Warrior.png)
  ![alt tag](https://github.com/diogoeiras/sevensisters/blob/master/cobra.png)
  ![alt tag](https://github.com/diogoeiras/sevensisters/blob/master/desmembrado.png)
  ![alt tag](https://github.com/diogoeiras/sevensisters/blob/master/desmembrado2com.png)
