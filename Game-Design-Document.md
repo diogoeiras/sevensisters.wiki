@@ -6,7 +6,7 @@
 * [Sound] (https://github.com/diogoeiras/sevensisters/wiki/Sound)
 * [Programming] (https://github.com/diogoeiras/sevensisters/wiki/Programming)
 * [Level design] (https://github.com/diogoeiras/sevensisters/wiki/Level-Design)
-* User Interface
+* [User Interface] (https://github.com/diogoeiras/sevensisters/wiki/User Interface)
 * Gameplay
 * Prototype
 * Acknowledgements
