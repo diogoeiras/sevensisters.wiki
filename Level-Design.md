@@ -8,36 +8,36 @@ Apolo também alertou os humanos para o grande perigo que corriam pois as grutas
 As sete irmãs, receando pelos seus defensores oferecem aos humanos algumas dádivas que lhes permitirão alcançar o seu objetivo:
 Maia confere-lhes uma rápida recuperação dos ferimentos; Taygeta confere-lhes a força da terra; Alcyone abençoa as suas armas; Asterope iluminará o caminho; Electra permite-lhes controlar pequenos raios, Celaeno permite-lhes desaparecer temporariamente nas sombras e Merope confere-lhes um escudo de luz.
 Após o combate os humanos regressam e colocam a água recolhida no altar.
-
-
+***
 #Nível 1
 Apolo usa o oráculo para lhes indicar o futuro e descobrem que apenas ultrapassando as 9 tarefas, conseguirão o apoio de Zeus, caso contrário Oríon, conseguirá com a ajuda de Ares, encontra-las, capturá-las e destruí-las.
 O oráculo indica assim 9 tarefas que os humanos deverão levar a cabo para garantir o apoio e proteção de Zeus, bem como para desviar Oríon dos seus objetivos.
 A primeira tarefa consiste em proteger os Carvalhos sagrado dedicado a Zeus na ilha de Kea (apresenta atualmente a maior floresta de carvalhos das cíclades) das chimeras (wikipedia - Chimera, a fire breathing three-headed monster with one head of lion, one of a snake, and another of a goat, lion claws in front and goat legs behind, and a long snake tail). 
 Pedir as Driades (ninfas dos carvalhos/arvores), como agradecimento, alguns ramos dos carvalhos sagrados de Zeus, para que os possam levar até Hephaestus na ilha de Lemmos, para que este faça setas para as cíclades oferecerem a Artemis, por quem Órion esta enamorado, de modo a conseguir o seu apoio. Devem também recolher sementes do carvalho sagrado, que irão plantar em todas as ilhas por onde se desloquem de modo a obter o apoio de Zeus.
-
+***
 #Nível 2
 No percurso ate Lemmos os jogadores deverão recolher algumas (12) penas perdidas na montanha onde a águia (a Aetus Dios) de Zeus nidifica, para completar as setas para Artémis. A área é protegida por Ophiotaurus (In Greek mythology, the Ophiotaurus was a creature that was part bull and part serpent). Devem também recolher a pele de um destes animais.
-
+***
 #Nível 3
 Durante o percurso até Lemmos deverão ainda derrotar os Stymphalian (man-eating birds with beaks of bronze, sharp metallic feathers they could launch at their victims, and poisonous dung. They were pets of Ares,) enviadas por Ares a pedido de Orion.
 Deverão recolher 3 destes passáros para obter o metal para as setas, bem como veneno para as embeber.
-
+***
 #Nível 4
 Na chegada a Lemmos deverão ultrapassar o labirinto construído por Hephaustus e escapar dos seus cães de ferro, de modo a conseguir entrar na sua oficina, e entregar os materiais necessários para a construção das setas e a pele dos Ophiotaurus para produzir uma armadura para Ares.
-
+***
 #Nível 5
 Ao sair da oficina, deverão derrotar as harpias [Harpies, creature with torso, head and arms of women, talons, tail and wings (mixed with the arms) of bird.] de modo a retornar ao templo. 
-
+***
 #Nível 6
 Os jogadores devem levar as flechas até a ilha de Delos e depositar as flechas no altar do templo de Artemis, escapando dos animais que circundam o templo: cães de caça, ursos, javalis e falcões. Não devem no entanto ferir os veados, caso contrário serão castigados pela deusa.
-
+***
 #Nível 7
-
+***
 #Nível 8
-
+***
 #Nível 9
 Os jogadores devem derrotar Oríon, arqueiro e caçador implacável, junto à entrada do templo. 
+***
 
 
 Nota:O local onde plantam as sementes de carvalho é importante - é o local onde recomeçam o nível quando perdem.
