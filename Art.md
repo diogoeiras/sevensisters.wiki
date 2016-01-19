@@ -14,5 +14,17 @@
  ![alt tag](https://github.com/diogoeiras/sevensisters/blob/master/caminho.png)
  ![alt tag](https://github.com/diogoeiras/sevensisters/blob/master/caminhos.png)
  ![alt tag](https://github.com/diogoeiras/sevensisters/blob/master/cobra.png)
+ ![alt tag](https://github.com/diogoeiras/sevensisters/blob/master/desmembrado.png)
+ ![alt tag](https://github.com/diogoeiras/sevensisters/blob/master/desmembrado2com.png)
+ ![alt tag](https://github.com/diogoeiras/sevensisters/blob/master/desmembrado2com.png)
+ ![alt tag](https://github.com/diogoeiras/sevensisters/blob/master/espada.png)
+ ![alt tag](https://github.com/diogoeiras/sevensisters/blob/master/fundo.png)
+ ![alt tag](https://github.com/diogoeiras/sevensisters/blob/master/gruta.png)
+ ![alt tag](https://github.com/diogoeiras/sevensisters/blob/master/mapa.png)
+ ![alt tag](https://github.com/diogoeiras/sevensisters/blob/master/rapariga.png)
+ ![alt tag](https://github.com/diogoeiras/sevensisters/blob/master/respirar-man1.png)
+ ![alt tag](https://github.com/diogoeiras/sevensisters/blob/master/respirar-man2.png)
+ ![alt tag](https://github.com/diogoeiras/sevensisters/blob/master/viraracabeça-man1.png)
+ ![alt tag](https://github.com/diogoeiras/sevensisters/blob/master/Warrior.png)
 
 
