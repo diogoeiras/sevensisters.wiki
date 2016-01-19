@@ -9,4 +9,4 @@
 * [User Interface] (https://github.com/diogoeiras/sevensisters/wiki/User Interface)
 * [Gameplay] (https://github.com/diogoeiras/sevensisters/wiki/Gameplay)
 * [Prototype] (https://github.com/diogoeiras/sevensisters/wiki/Prototype)
-* Acknowledgements
+* [Acknowledgements] (https://github.com/diogoeiras/sevensisters/wiki/Acknowledgements)
