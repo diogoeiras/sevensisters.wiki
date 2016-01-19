@@ -8,5 +8,5 @@
 * [Level design] (https://github.com/diogoeiras/sevensisters/wiki/Level-Design)
 * [User Interface] (https://github.com/diogoeiras/sevensisters/wiki/User Interface)
 * [Gameplay] (https://github.com/diogoeiras/sevensisters/wiki/Gameplay)
-* Prototype
+* [Prototype] (https://github.com/diogoeiras/sevensisters/wiki/Prototype)
 * Acknowledgements
