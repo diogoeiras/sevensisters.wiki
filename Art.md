@@ -1,8 +1,12 @@
-Inicialmente abordou-se um conceito pixelizado, comum a alguns dos jogos deste género.
+
+No início deste projecto, a equipa tinha como conceito visual uma imagem mais "pixelizada".
+No entanto, por este estilo ser semelhante a muitos outros jogos deste género, a ideia foi abandonada e substituída por algo mais tradicional.
+
  ![alt tag](https://github.com/diogoeiras/sevensisters/blob/master/respirar-man1.png)
  ![alt tag](https://github.com/diogoeiras/sevensisters/blob/master/respirar-man2.png)
 
-A medida que o projeto evoluía, foram efetuados algumas abordagens diversificadas e optou-se por um estilo que lembra as marionetas de sombra.Aqui a estrutura base das personagens e dos elementos de jogo é fixa, sendo alterados alguns elementos modulares que conferem especificidade. 
+O conceito tem agora como inspiração o teatro de sombras por ser uma forma popular de entretenimento tanto para crianças quanto para adultos em muitos países ao redor do mundo inteiro. Visto esta história remontar à antiguidade, na Grécia, o novo estilo é desenvolvido primeiramente em papel, de forma tradicional, contendo alguns elementos típicos da época e local.
+Aqui a estrutura base das personagens e dos elementos de jogo é fixa, sendo alterados alguns elementos modulares que conferem especificidade. 
 
  ![alt tag](https://github.com/diogoeiras/sevensisters/blob/master/desmembrado.png)
  ![alt tag](https://github.com/diogoeiras/sevensisters/blob/master/rapariga.png)
