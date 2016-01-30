@@ -1,12 +1,17 @@
 #Nível 0
 Depois de transformadas em pombas por Zeus, as pleiades escapam para as ilhas Cyclades, no mar Egeu, onde se refugiam, em Naxos. É aqui que Merope conhece Deion, um dos jovens soldados que protege a porta do Templo de Apolo (a Portara), e o seu irmão de armas Antreas. Ao descobrirem que Orion continua a sua caçada, as sete irmãs procuram o templo de Apollo, filho de Zeus para aí pedirem o seu apoio. 
+
 No templo de Apolo, Deus da música, da verdade e da luz, o filho de Zeus informa as sete irmãs que pode usar a sua luz para as esconder, mas não para sempre. Apenas usando o poder do oráculo poderá ajudá-las a antever o futuro e assim descobrirem como podem escapar a Orion e Ares. 
 Infelizmente, o oráculo não se encontra no templo, nem Apollo o pode abandonar enquanto lhes confere proteção, bem como as irmãs, sob pena de serem descobertas.
+
 Deion enamorado, por Merope, e Antreas, enternecido pela tristeza das ninfas, prometem ajudá-las na sua fuga de Orion, voluntariando-se para encontrar e trazer o oráculo ao templo.
+
 Apolo dá-lhes instruções para se dirigirem às cavernas no norte da ilha, mergulharem na escuridão e recolherem um pouco da água da fonte cujos vapores indicavam o futuro, para a depois a colocarem no seu altar. 
 Apolo também alertou os humanos para o grande perigo que corriam pois as grutas estavam repletas de soldados serpente, discípulos de Píton que ele havia morto no início dos tempos.
+
 As sete irmãs, receando pelos seus defensores oferecem aos humanos algumas dádivas que lhes permitirão alcançar o seu objetivo:
 Maia confere-lhes uma rápida recuperação dos ferimentos; Taygeta confere-lhes a força da terra; Alcyone abençoa as suas armas; Asterope iluminará o caminho; Electra permite-lhes controlar pequenos raios, Celaeno permite-lhes desaparecer temporariamente nas sombras e Merope confere-lhes um escudo de luz.
+
 Após o combate os humanos regressam e colocam a água recolhida no altar.
 ***
 #Nível 1
