@@ -12,7 +12,6 @@ Um dos aspetos mais interessantes do conceito é o facto da estrutura base das p
  ![alt tag](https://github.com/diogoeiras/sevensisters/blob/master/espada.png)
  ![alt tag](https://github.com/diogoeiras/sevensisters/blob/master/cobra.png)
 
-Toda a arte do jogo remete também para desenhos a lápis em papel, lembrando livros e civilizações antigas, o que permite também uma maior imersão do jogador na história no ambiente mitológico.
 
  ![alt tag](https://github.com/diogoeiras/sevensisters/blob/master/mapa.png)
  
