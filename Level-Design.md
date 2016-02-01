@@ -39,5 +39,5 @@ Os jogadores devem levar as flechas até a ilha de Delos e depositar as flechas 
 Os jogadores devem derrotar Oríon, arqueiro e caçador implacável, junto à entrada do templo de Apolo, apoiados pela deusa Artémis e de Zeus, que impedem a intervenção de outros deuses. 
 ***
 
-Nota: O local onde plantam as sementes de carvalho é importante - é o local onde recomeçam o nível quando perdem.
+_Nota: O local onde plantam as sementes de carvalho é importante - é o local onde recomeçam o nível quando perdem.
 
