@@ -1,4 +1,5 @@
 **Menu principal**
+
 O menu principal é bastante simples e intuitivo, tendo apenas uma referência ao nome do jogo, bem como o botão "Play" e "Cancel".
 
 ***
