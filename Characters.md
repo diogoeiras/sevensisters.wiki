@@ -34,7 +34,22 @@ Zeus era o Rei dos Deuses, e simultaneamente o Deus do céu, do tempo, da lei, o
 #Ártemis 
 Filha de Zeus e irmã gêmea de Apolo, era a deusa grega da lua, da caça, dos animais selvagens, do parto e da virgindade. É muitas vezes descrita ou representada a empunhar um arco e flechas. O cervo e o cipreste eram sagrados para ela.
 
+#Hephaustus
+
 ***
 #Antreas e Deion
 Antreas significa guerreiro ou simplesmente homem, e Deion significa seguidor de Zeus. 
 Soldados humanos que protegem a porta do templo de Apollo (a Portara) na ilha de Naxos. Estes soldados apoiam e protegem as ninfas, pois Deion encontra-se enamorado por Merope, e Antreas, enternecido pela tristeza das ninfas, promete ajudá-las na sua fuga de Oríon.
+
+***
+#Chimeras
+Monstro de três cabeças (leão, cobra e cabra), com garras de leão nos membros anteriores e com membros posteriores de cabra, terminando com uma longa cauda de cobra. 
+
+#Ophiotaurus 
+Uma criatura metade touro metade cobra.
+
+#Stymphalian
+Pássaros comedores de homens, com bicos de bronze, penas metálicas afiadas que atiravam as vítimas juntamento com veneno. São animais de estimação de Ares. 
+
+#Harpias 
+Criaturas com tronco, cabeça e braços de mulher, com restantes elementos de pássaro.
