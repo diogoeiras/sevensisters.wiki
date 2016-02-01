@@ -12,8 +12,6 @@ O estilo artístico utilizado teve como inspiração o teatro de sombras, bem co
 Uma vez que esta história remonta a uma visão mitológica da Grécia antiga, os elementos são desenvolvidos primeiramente recorrendo ao  tradicional papel e lápis, tendo o cuidado de representar aspetos típicos da época e local, como por exemplo, no desenvolvimento das cobras associadas ao nível 1 foram tidas em consideração as características das espécies de cobras endémicas (Figura 3.). 
 
 <img src="https://github.com/diogoeiras/sevensisters/blob/master/cobra.png" width="400">
-<img src="https://github.com/diogoeiras/sevensisters/blob/master/arrow.png" width="100">
-<img src="https://github.com/diogoeiras/sevensisters/blob/master/espada.png" width="100"> 
 
 Figura 3. Elementos de jogo.
 
