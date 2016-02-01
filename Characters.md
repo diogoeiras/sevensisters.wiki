@@ -35,6 +35,7 @@ Zeus era o Rei dos Deuses, e simultaneamente o Deus do céu, do tempo, da lei, o
 Filha de Zeus e irmã gêmea de Apolo, era a deusa grega da lua, da caça, dos animais selvagens, do parto e da virgindade. É muitas vezes descrita ou representada a empunhar um arco e flechas. O cervo e o cipreste eram sagrados para ela.
 
 #Hephaustus
+Hephaestus é o Deus grego dos ferreiros, artesãos, escultores, metalurgia, fogo e vulcões. 
 
 ***
 #Antreas e Deion
