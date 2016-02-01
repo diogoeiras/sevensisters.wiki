@@ -12,22 +12,20 @@ To start the game the player has to press the button shown on the center right o
 
 **Game play**
 
-Durante o decorrer do jogo, o utilizador terá acesso a informações sobre a vitalidade e "mana" disponível para relizar técnicas especiais através das barras de vida e "mana" no canto superior esquerdo. As técnicas especiais disponíveis estão representadas por pequenos quadrados abaixo das barras, que apenas se encontram preenchidos se essa técnica estiver disponível. O jogador apenas tem de selecionar a técnica pretendida para a poder utilizar. 
+Durante o decorrer do jogo, o utilizador terá acesso a informações sobre a vitalidade e "mana" disponível para realizar técnicas especiais através das barras de vida e "mana" no canto superior esquerdo. As técnicas especiais disponíveis estão representadas por pequenos quadrados abaixo das barras, que apenas se encontram preenchidos se essa técnica estiver disponível. O jogador apenas tem de selecionar a técnica pretendida para a poder utilizar. 
 
 
-**Items management**
-**The items management pop-up screen is divided in two areas. The left side shows a circle with three slots where the player can combine the power of the collected gems. The right side shows six slots divided in two columns, each with three rows. The left column is where the collected gems appear. The right column is the place for other collected items.**
-
-**The player combines the power of the gems by dragging and dropping the gems in the left circle slots.**
+**Itens**
+Os itens recolhidos e necessários para o concluir do jogo são depois armazenados no canto inferior esquerdo.
 
 
 **Diálogos**
 
-Os diálogos entre as personages são despoletados em locais específicos de modo a potenciar o desenvolvimento do jogo, surgindo a indicação no canto superior direito de que está disponível uma situação de diálogo e qual a tecla que devem selecionar de modo a acessar a essa informação se o pretenderem.
+Os diálogos entre as personagens são despoletados em locais específicos de modo a potenciar o desenvolvimento do jogo, surgindo a indicação no canto superior direito de que está disponível uma situação de diálogo e qual a tecla que devem selecionar de modo a aceder a essa informação se o pretenderem.
 
 **Definições**
 
-O martelo representa o acesso as definições, como as associadas ao audio.
+O martelo representa o acesso as definições, como as associadas ao áudio.
 
 **Fim de jogo**
 
