@@ -37,6 +37,9 @@ Filha de Zeus e irmã gêmea de Apolo, era a deusa grega da lua, da caça, dos a
 #Hephaustus
 Hephaestus é o Deus grego dos ferreiros, artesãos, escultores, metalurgia, fogo e vulcões. 
 
+#Dríades
+Ninfas dos carvalhos/arvores.
+
 ***
 #Antreas e Deion
 Antreas significa guerreiro ou simplesmente homem, e Deion significa seguidor de Zeus. 
