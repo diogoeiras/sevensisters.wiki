@@ -10,9 +10,10 @@ Uma vez que esta história remonta a uma visão mitológica da Grécia antiga, o
 ![alt tag](https://github.com/diogoeiras/sevensisters/blob/master/cobra.png)
 ![alt tag](https://github.com/diogoeiras/sevensisters/blob/master/arrow.png)
 ![alt tag](https://github.com/diogoeiras/sevensisters/blob/master/espada.png) Figura 3. Elementos de jogo.
-Um dos aspetos mais interessantes do conceito é o facto da estrutura base das personagens do jogo ser fixa, sendo alterados alguns elementos modulares que conferem especificidade, mas que simultanemanete permitem que os jogadores identifiquem rapidamente as personagesn do jogo, bem como os seus papeis.
+
+Um dos aspetos mais interessantes do conceito é o facto da estrutura base das personagens do jogo ser fixa, sendo alterados alguns elementos modulares que conferem especificidade (Figura 4.), mas que simultanemanete permitem que os jogadores identifiquem rapidamente as personagesn do jogo, bem como os seus papeis.
  ![alt tag](https://github.com/diogoeiras/sevensisters/blob/master/desmembrado.png)
- ![alt tag](https://github.com/diogoeiras/sevensisters/blob/master/rapariga.png)
+ ![alt tag](https://github.com/diogoeiras/sevensisters/blob/master/rapariga.png)Figura 4. Estrutura modular.
 
  
 
