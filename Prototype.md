@@ -1,1 +1,1 @@
-Foi desenvolvido um protótipo, o qual pode ser descarregado [aqui](https://feupload.fe.up.pt/get/i6iN9YSAzRXMALk).
+No final deste processo criativo, foi desenvolvido e apresentado o protótipo funcional do nível 0, que pode ser descarregado [aqui](https://feupload.fe.up.pt/get/i6iN9YSAzRXMALk).
