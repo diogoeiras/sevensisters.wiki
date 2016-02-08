@@ -1,0 +1,3 @@
+Visto termos escolhido o Unity como motor para o nosso jogo, foram nos dadas duas linguagens, por defeito, para programar, que são C# e UnityScript. C# é uma linguagem padrão da indústria, pertencente à plataforma .NET, enquanto UnityScript é uma linguagem adaptada ao uso do Unity, sendo baseada no Javascript.  
+A nossa escolha recaiu no C# pelo facto de a equipa já estar habituada à linguagem e por existir uma maior comunidade de Unity à volta dela.  
+Durante o desenvolvimento do código, a equipa tentou que o mesmo fosse feito de uma forma modular e não intrusivo a outras funcionalidades anteriormente desenvolvidas. Além disso, tentou-se separar e definir bem os diferentes tipos de comportamentos, não existindo grandes misturas entre _scripts_.
