@@ -3,23 +3,20 @@
 O menu principal é bastante simples e intuitivo, tendo apenas uma referência ao nome do jogo, bem como o botão "Play" e "Cancel".
 
 ***
-**VER aqui as teclas**
-**Q - Quit**
-**H - Hide items**
-**M - Manage items**
-**Space bar - Attack**
-**Cursor keys - Player movement**
-**To start the game the player has to press the button shown on the center right of the screen.**
+**Left Mouse ou Ctrl - Atacar**
+**Shift              - Magia/Escudo**
+**Enter              - Interagir**
+**Arrows or WASD     - Player movement**
 
 ***
 **Game play**
 
-Durante o decorrer do jogo, o utilizador terá acesso a informações sobre a vitalidade e "mana" disponível para realizar técnicas especiais através das barras de vida e "mana" no canto superior esquerdo. As técnicas especiais disponíveis estão representadas por pequenos quadrados abaixo das barras, que apenas se encontram preenchidos se essa técnica estiver disponível. O jogador apenas tem de selecionar a técnica pretendida para a poder utilizar. 
+Durante o decorrer do jogo, o utilizador terá acesso a informações sobre a vitalidade e "mana" disponível para realizar técnicas especiais através das barras de vida e "mana", respetivamente, no canto superior esquerdo. As técnicas especiais disponíveis estão representadas por pequenos quadrados abaixo das barras, que apenas se encontram preenchidos se essa técnica estiver disponível. O jogador apenas tem de selecionar a técnica pretendida para a poder utilizar (não implementado). 
 
 ***
 **Itens**
 
-Os itens recolhidos e necessários para o concluir do jogo são depois armazenados no canto inferior esquerdo.
+Os itens recolhidos e necessários para o concluir do jogo são depois armazenados no canto inferior esquerdo. (não implementado)
 
 ***
 **Diálogos**
@@ -29,7 +26,7 @@ Os diálogos entre as personagens são despoletados em locais específicos de mo
 ***
 **Definições**
 
-O martelo representa o acesso as definições, como as associadas ao áudio.
+O martelo representa o acesso as definições, como as associadas ao áudio (não implementado).
 
 ***
 **Fim de jogo**
